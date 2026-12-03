@@ -178,7 +178,7 @@ export default function VideoLibrary({
   // ======================================
 
   return (
-    <section className="min-h-screen bg-[#F5F3EE] px-6 py-12 text-[#111111] md:px-12">
+    <section className="min-h-screen bg-[#E9E9E9] px-6 py-12 text-[#111111] md:px-12">
       <div className="mx-auto max-w-[1440px]">
 
         {/* ======================================

@@ -6,7 +6,7 @@ const navigation = [
   { label: "THE CAST", href: "/cast" },
   { label: "THE RECORDS", href: "/records" },
   { label: "WATCH", href: "/watch" },
-  { label: "LOOKBOOK", href: "/lookbook" },
+  { label: "PHOTOBOOTH", href: "/photobooth" },
   { label: "CONNECT", href: "/connect" },
 ];
 

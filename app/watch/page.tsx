@@ -12,7 +12,7 @@ export default function WatchPage() {
     <>
       <Navbar />
 
-      <main className="bg-[#F5F3EE] text-[#111111]">
+      <main className="bg-[#E9E9E9] text-[#111111]">
 
         {/* Editorial Header */}
         <section className="px-6 pb-20 pt-8 md:px-12">

@@ -43,7 +43,7 @@ const categories = [
 
 export default function WatchGallery() {
   return (
-    <section className="bg-[#F5F3EE] px-6 py-16 text-[#111111] md:px-12">
+    <section className="bg-[#E9E9E9] px-6 py-16 text-[#111111] md:px-12">
       <div className="mx-auto max-w-[1440px]">
 
         {/* Header */}

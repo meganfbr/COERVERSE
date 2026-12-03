@@ -32,7 +32,7 @@ export default async function VideoDetailPage({
     <>
       <Navbar />
 
-      <main className="min-h-screen bg-[#F5F3EE] text-[#111111]">
+      <main className="min-h-screen bg-[#E9E9E9] text-[#111111]">
         <div className="mx-auto max-w-[1200px] px-6 py-12 md:px-12">
 
           {/* Back */}

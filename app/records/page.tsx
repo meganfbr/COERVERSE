@@ -4,6 +4,8 @@ import Link from "next/link";
 import { ArrowUpRight, ArrowLeft } from "lucide-react";
 
 import Navbar from "../../components/Navbar";
+import AwardsShowcase from "../../components/records/AwardsShowcase";
+import StreamingStats from "../../components/records/StreamingStats";
 import Footer from "../../components/Footer";
 
 const records = [
@@ -184,7 +186,15 @@ export default function RecordsPage() {
             </div>
           </section>
 
-          
+          <div className="my-10 bg-[#B7EF54] p-8 text-center text-3xl font-black text-black">
+          TEST RECORDS UPDATE BERHASIL
+        </div>
+        {/* THE TROPHY ROOM */}
+        <AwardsShowcase />
+
+        {/* CORTIS BY THE NUMBERS */}
+        <StreamingStats />
+
         {/* Stream The Music */}
         <section className="border-t border-black py-16 md:py-20">
         <h2 className="text-[clamp(2.8rem,6vw,6rem)] font-black leading-none tracking-[-0.05em]">
